@@ -1,0 +1,284 @@
+/* ==========================
+   LittleSun Style
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#fffdf9;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.navbar{
+    background:#ffffff;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
+}
+
+.navbar-brand{
+    font-size:1.7rem;
+    font-weight:700;
+    color:#ff9f1c !important;
+}
+
+.nav-link{
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ff9f1c !important;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#fff8ef,#ffffff);
+    padding:80px 0;
+}
+
+.hero h1{
+    font-weight:800;
+    color:#ff9f1c;
+}
+
+.hero h3{
+    color:#444;
+}
+
+.hero p{
+    margin-bottom:30px;
+}
+
+.hero img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btn-main{
+    background:#ffb84d;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-main:hover{
+    background:#ff9800;
+    color:white;
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   Sections
+========================== */
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-weight:700;
+    margin-bottom:50px;
+    color:#333;
+}
+
+/* ==========================
+   Product Cards
+========================== */
+.product-card{
+max-width:700px;
+margin:auto;
+border:none;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 25px rgba(0,0,0,.15);
+}
+
+.product-card img{
+width:100%;
+height:550px;
+object-fit:cover;
+}
+
+.carousel-item{
+padding:30px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+background-color:#ffb84d;
+border-radius:50%;
+padding:20px;
+}
+
+/* ==========================
+   Features
+========================== */
+
+.features{
+    background:#fff7ec;
+}
+
+.feature-box{
+    text-align:center;
+    padding:25px;
+}
+
+.feature-icon{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.feature-box h5{
+    font-weight:600;
+}
+
+/* ==========================
+   Order Form
+========================== */
+
+.order{
+    background:#fff7ec;
+}
+
+.form-control,
+.form-select{
+    border-radius:10px;
+    padding:12px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#ffb84d;
+    box-shadow:0 0 0 0.2rem rgba(255,184,77,0.25);
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:40px 0;
+}
+
+footer h4{
+    color:#ffb84d;
+    margin-bottom:15px;
+}
+
+footer p{
+    margin-bottom:8px;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:992px){
+
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    margin-top:30px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero h3{
+    font-size:1.3rem;
+}
+
+.section-title{
+    font-size:1.8rem;
+}
+
+.card img{
+    height:250px;
+}
+  
+
+}
+
+@media(max-width:576px){
+
+.hero{
+    padding:50px 0;
+}
+
+.btn-main{
+    width:100%;
+}
+
+}.carousel-item img{
+    width:100%;
+    height:700px;
+    object-fit:cover;
+}
+
+.carousel-caption{
+    background:rgba(0,0,0,0.5);
+    border-radius:15px;
+    padding:20px;
+}
+..product-card{
+    width:80%;
+    margin:auto;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.product-card img{
+    width:100%;
+    height:auto;
+    object-fit:contain;
+}
+
+.carousel-item{
+    padding:20px;
+}
+
+
+.carousel-control-next-icon{
+    background-color:#ffb84d;
+    border-radius:50%;
+    padding:20px;
+}
